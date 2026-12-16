@@ -17,27 +17,7 @@ We made some minor changes to the code to be able to use the merge-and-shrink he
 
 The experiments use a subset of the NEW benchmark collection provided by Torralba et al. (2021). The exact benchmark we used is the *benchmark.zip* file.
 
-### 1.3. Heuristic configurations
-
-The following heuristic configurations are evaluated:
-
-| Configuration | Heuristic | Admissible |
-|---|---|---|
-| `deadcut` | Maximum of LM-cut and dead-end PDB | Yes |
-| `deadpdb` | Dead-end pattern databases | Yes |
-| `max` | Maximum heuristic | Yes |
-| `ipdb` | Incremental pattern databases | Yes |
-| `lmcut` | LM-cut | Yes |
-| `mas` | Merge-and-Shrink | Yes |
-| `add` | Additive heuristic | No |
-| `cea` | Context-enhanced additive heuristic | No |
-| `cg` | Causal graph heuristic | No |
-| `ff` | FF heuristic | No |
-| `goalcount` | Goal-counting heuristic | No |
-
-Additionally, blind search and symbolic search are evaluated as baselines.
-
-### 1.4. Experimental setup
+### 1.3. Experimental setup
 
 All experiments were conducted on the [sciCORE HPC cluster](https://scicore.unibas.ch/) at the University of Basel.
 
@@ -46,7 +26,7 @@ The following resource limits were applied to each run:
 - Time limit: 1800 seconds (30 minutes)
 - Memory limit: 8 GB
 
-### 1.5. Requirements
+### 1.4. Requirements
 
 In order to build and run the planner the following are necessary:
 - Python 3.12
