@@ -96,7 +96,7 @@ python3 scripts/extract_heuristic_results_csv.py
 To create the plots used in the paper run this command:
 
 ```bash
-python3 scripts/plot_overall_resources_by_coverage.py --input heuristic-results.csv --output-dir overall-resource-plots-by-coverage
+python3 scripts/paper_plots.py --input heuristic-results.csv --output-dir overall-resource-plots-by-coverage
 ```
 
 For the runtime plot we used the "--linear" flag.
